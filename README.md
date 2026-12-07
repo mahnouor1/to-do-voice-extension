@@ -1,12 +1,14 @@
 <p align="center">
-  <img src="assets/logo-wordmark-on-black.svg" alt="pyng." width="360" />
+  <img src="assets/logo-wordmark-on-black.svg" alt="pyng" width="360" />
 </p>
 
 <p align="center"><strong>Speak your day in English or Urdu. AI turns it into tasks.</strong></p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-C8F135.svg?labelColor=0A0A0B" alt="License: MIT" /></a>
-  <img src="https://img.shields.io/badge/Chrome-Manifest%20V3-C8F135?labelColor=0A0A0B" alt="Manifest V3" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FA86C4?style=flat-square&labelColor=0A0A0B" alt="License: MIT" /></a>
+  <img src="https://img.shields.io/badge/Chrome-Manifest%20V3-FA86C4?style=flat-square&labelColor=0A0A0B" alt="Chrome Manifest V3" />
+  <img src="https://img.shields.io/badge/speaks-English%20%C2%B7%20Urdu-FA86C4?style=flat-square&labelColor=0A0A0B" alt="English · Urdu" />
+  <a href="https://github.com/PYNG-w/to-do-voice-extension/releases/latest"><img src="https://img.shields.io/github/v/release/PYNG-w/to-do-voice-extension?style=flat-square&color=FA86C4&labelColor=0A0A0B" alt="Latest release" /></a>
 </p>
 
 <p align="center">
@@ -53,3 +55,5 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 [MIT](LICENSE)
+
+<sub>**Brand:** Taffy `#FA86C4` · Black `#0A0A0B` · White `#F5F5F7`</sub>

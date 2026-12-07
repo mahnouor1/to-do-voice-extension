@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Pyng",
   "short_name": "Pyng",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Speak your day in English or Urdu. AI turns it into tasks.",
   "minimum_chrome_version": "116",
   "permissions": ["storage", "alarms", "notifications",

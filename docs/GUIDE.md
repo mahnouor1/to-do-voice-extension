@@ -29,7 +29,7 @@ Everything in detail. The short version is in the [README](../README.md).
 - ✨ **Plan my day.** AI fits today's open tasks into realistic time slots (high priority first, 15-minute buffers).
 - ✅ **What I did today.** A copyable log of everything you finished today.
 - 💾 **Export / Import** as JSON.
-- 🖤 **Black theme** with a lime accent, bundled Inter + Space Grotesk fonts (no font CDN), and 12- or 24-hour times.
+- 🖤 **Black theme** with a Taffy pink (#FA86C4) accent, bundled Inter + Space Grotesk fonts (no font CDN), and 12- or 24-hour times.
 - 🔒 **Local-first.** No server, no account, no analytics.
 - 🔑 **BYOK.** Bring your own free Groq key. Pyng still works without one.
 
@@ -201,7 +201,7 @@ Full details: [PRIVACY.md](../PRIVACY.md).
 - [ ] English, Urdu and mixed voice
 - [ ] Toolbar icon opens the popup: mic (with and without mic permission), quick add, Plan my day, Open full board, gear → Settings
 - [ ] Popup status button cycles To do → Doing → Done → To do; the board and side panel follow live
-- [ ] Row icons (popup and side panel): Edit opens the inline editor; Delete shows "Task deleted · Undo". Done rows show only Delete; icons have tooltips and a lime focus ring; long titles end in "…" without pushing the icons out
+- [ ] Row icons (popup and side panel): Edit opens the inline editor; Delete shows "Task deleted · Undo". Done rows show only Delete; icons have tooltips and a Taffy focus ring; long titles end in "…" without pushing the icons out
 - [ ] Popup inline edit: click a title, change fields, Enter saves, Escape cancels; Delete from the editor
 - [ ] Delete → "Task deleted · Undo" for 5 s; Undo brings the task (and its reminder) back
 - [ ] Done tab: today's finished tasks, newest first; Clear done + Undo

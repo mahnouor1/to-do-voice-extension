@@ -1,7 +1,8 @@
 /*
  * theme.css — Pyng brand tokens, fonts and shared components.
  * Loaded first by every page (app tab, side panel, welcome page, popup).
- * Dark only. Lime is reserved for primary actions, the mic, focus rings and the active tab.
+ * Dark only. Taffy (pink) is reserved for primary actions, the mic, focus rings and the active tab.
+ * Text and icons ON Taffy are always --on-accent (#0A0A0B), never white.
  */
 
 /* ---------- Fonts (bundled, OFL; see fonts/OFL-*.txt) ---------- */
@@ -48,7 +49,10 @@
   --text: #F4F4F5;
   --text-2: #A1A1AA;
   --text-3: #8B8B95;
-  --accent: #C8F135;
+  --accent: #FA86C4;        /* Taffy */
+  --accent-hover: #FCB3DA;
+  --accent-press: #E86AAE;
+  --accent-soft: rgba(250, 134, 196, 0.55);
   --on-accent: #0A0A0B;
   --prio-high: #F87171;
   --prio-med: #FBBF24;
@@ -120,7 +124,8 @@ a:hover { color: #fff; }
 .btn:disabled, .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
 
 .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
-.btn-primary:hover:not(:disabled):not([aria-disabled="true"]) { background: #D4F75C; border-color: #D4F75C; }
+.btn-primary:hover:not(:disabled):not([aria-disabled="true"]) { background: var(--accent-hover); border-color: var(--accent-hover); }
+.btn-primary:active:not(:disabled):not([aria-disabled="true"]) { background: var(--accent-press); border-color: var(--accent-press); }
 
 .btn-white { background: var(--text); border-color: var(--text); color: var(--on-accent); font-weight: 600; }
 .btn-white:hover:not(:disabled):not([aria-disabled="true"]) { background: #fff; border-color: #fff; }
@@ -162,8 +167,8 @@ input[type="checkbox"] { accent-color: var(--accent); }
   cursor: pointer; display: grid; place-items: center; flex-shrink: 0;
   transition: transform 0.1s, background 0.15s;
 }
-.mic-btn:hover { background: #D4F75C; }
-.mic-btn:active { transform: scale(0.96); }
+.mic-btn:hover { background: var(--accent-hover); }
+.mic-btn:active { transform: scale(0.96); background: var(--accent-press); }
 .mic-btn.recording { animation: pulse 1.4s infinite; }
 .mic-btn.busy { opacity: 0.6; cursor: progress; }
 .mic-btn:focus-visible { outline-offset: 3px; }
@@ -172,9 +177,9 @@ input[type="checkbox"] { accent-color: var(--accent); }
   font-size: 12px; color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap;
 }
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(200, 241, 53, 0.5); }
-  70% { box-shadow: 0 0 0 12px rgba(200, 241, 53, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(200, 241, 53, 0); }
+  0% { box-shadow: 0 0 0 0 var(--accent-soft); }
+  70% { box-shadow: 0 0 0 12px rgba(250, 134, 196, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(250, 134, 196, 0); }
 }
 
 /* Live waveform: bars use the canvas's `color`. */

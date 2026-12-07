@@ -1,8 +1,8 @@
-# Chrome Web Store listing: Pyng v1.4.0
+# Chrome Web Store listing: Pyng v1.5.0
 
 Copy each section into the matching field in the Chrome Web Store Developer Dashboard.
 
-Upload package: `store/pyng-store-v1.4.0.zip` (manifest.json at the zip root)
+Upload package: `store/pyng-store-v1.5.0.zip` (manifest.json at the zip root)
 
 ---
 
