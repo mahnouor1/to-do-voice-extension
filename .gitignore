@@ -20,8 +20,9 @@ credentials*.json
 # Local exports from the app
 pyng-tasks-*.json
 
-# Local tooling
-.claude/settings.local.json
+# Local tooling (editor/assistant config stays out of the repo)
+.claude/
+CLAUDE.md
 graphify-out/
 
 # Chrome Web Store assets (only the listing text is tracked)
