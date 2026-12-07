@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <img src="docs/demo.gif" alt="Pyng demo: speaking tasks in Urdu and English, AI picking the date and time, and a reminder ringing with sound" width="720" />
-  <br />
+  <img src="docs/demo.gif" alt="Pyng demo: speak in Urdu or English, get tasks and reminders" width="340">
+  <br>
   <a href="docs/demo.mp4">▶ Watch with sound</a>
 </p>
 
