@@ -55,7 +55,7 @@ body { min-height: 0; position: relative; }
 .pp-hero.is-recording .pp-rec-timer { display: inline; }
 
 .pp-type-toggle {
-  align-self: center; margin-top: 6px; height: 28px; padding: 0 10px; border: none; border-radius: 8px;
+  align-self: center; margin-top: 6px; height: 28px; padding: 0 10px; display: inline-flex; align-items: center; gap: 6px; border: none; border-radius: 8px;
   background: none; cursor: pointer; font: 500 13px var(--font-body); color: var(--text-2);
 }
 .pp-type-toggle:hover { color: var(--text); background: var(--surface-btn); }
@@ -142,3 +142,7 @@ body { min-height: 0; position: relative; }
 /* 5. Footer */
 .pp-footer { flex-shrink: 0; display: flex; gap: 10px; }
 .pp-foot-btn { flex: 1; height: 44px; font-size: 14px; font-weight: 600; }
+.pp-kbd-ic { flex-shrink: 0; }
+/* Plan my day: primary (hover/pressed from .btn-primary); without a key it stays neutral, tooltip explains why. */
+.pp-plan { color: var(--on-accent); }
+.pp-plan[aria-disabled="true"] { background: var(--surface-btn); border-color: var(--border-2); color: var(--text-2); opacity: 1; }

@@ -8,7 +8,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FA86C4?style=flat-square&labelColor=0A0A0B" alt="License: MIT" /></a>
   <img src="https://img.shields.io/badge/Chrome-Manifest%20V3-FA86C4?style=flat-square&labelColor=0A0A0B" alt="Chrome Manifest V3" />
   <img src="https://img.shields.io/badge/speaks-English%20%C2%B7%20Urdu-FA86C4?style=flat-square&labelColor=0A0A0B" alt="English · Urdu" />
-  <a href="https://github.com/PYNG-w/to-do-voice-extension/releases/latest"><img src="https://img.shields.io/github/v/release/PYNG-w/to-do-voice-extension?style=flat-square&color=FA86C4&labelColor=0A0A0B" alt="Latest release" /></a>
+  <a href="https://github.com/mahnouor1/to-do-voice-extension/releases/latest"><img src="https://img.shields.io/github/v/release/mahnouor1/to-do-voice-extension?style=flat-square&color=FA86C4&labelColor=0A0A0B" alt="Latest release" /></a>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ Pyng is an open-source, voice-first to-do list for Chrome. Say *"kal subah 10 ba
 
 ## Install
 
-1. Download `pyng-v*.zip` from [Releases](https://github.com/PYNG-w/to-do-voice-extension/releases) and unzip it, or `git clone https://github.com/PYNG-w/to-do-voice-extension.git`.
+1. Download `pyng-v*.zip` from [Releases](https://github.com/mahnouor1/to-do-voice-extension/releases) and unzip it, or `git clone https://github.com/mahnouor1/to-do-voice-extension.git`.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and pick the folder that contains `manifest.json`.
 4. Optional: paste a free key from https://console.groq.com/keys on the welcome page (or later in ⚙ Settings) for AI parsing and accurate Urdu voice.

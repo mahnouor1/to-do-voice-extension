@@ -1,8 +1,8 @@
-# Chrome Web Store listing: Pyng v1.5.0
+# Chrome Web Store listing: Pyng v1.5.1
 
 Copy each section into the matching field in the Chrome Web Store Developer Dashboard.
 
-Upload package: `store/pyng-store-v1.5.0.zip` (manifest.json at the zip root)
+Upload package: `store/pyng-store-v1.5.1.zip` (manifest.json at the zip root)
 
 ---
 
@@ -53,7 +53,7 @@ PRIVACY
 • Your key never leaves your browser except to authenticate with that provider.
 
 OPEN SOURCE
-Pyng is MIT-licensed. Code, issues and contributions: https://github.com/PYNG-w/to-do-voice-extension
+Pyng is MIT-licensed. Code, issues and contributions: https://github.com/mahnouor1/to-do-voice-extension
 
 ### Category
 Productivity → Workflow & Planning
@@ -102,7 +102,7 @@ Leave every other category unticked (personally identifiable info, health, finan
 - Removing the extension deletes all stored data.
 
 ### Privacy policy URL
-https://github.com/PYNG-w/to-do-voice-extension/blob/main/PRIVACY.md
+https://github.com/mahnouor1/to-do-voice-extension/blob/main/PRIVACY.md
 
 ---
 
